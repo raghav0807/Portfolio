@@ -86,7 +86,7 @@ const ContactForm = () => {
               id="name"
               name="name"
               value={formData.name}
-              placeholder="None"
+              placeholder="Name"
               onChange={handleChange}
               className="mb-8 w-full appearance-none rounded-lg border border-stone-50/30 bg-transparent px-3 py-2 text-sm focus:border-stone-400 focus:outline-none"
             />
