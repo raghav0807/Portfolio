@@ -23,11 +23,16 @@ import { SiMongodb } from "react-icons/si";
 import { FaNodeJs } from "react-icons/fa";
 // import { BiLogoPostgresql } from "react-icons/bi";
 // import { RiReactjsLine } from "react-icons/ri";
-import { FaEnvelope, FaCode } from "react-icons/fa";
+import { FaEnvelope } from "react-icons/fa";
 import {
   SiMysql,
   SiJavascript,
   SiPython,
+  SiSpringboot,
+  SiAngular,
+  SiPostgresql,
+  SiAnsible,
+  SiLeetcode,
   // SiMongodb,
   SiTailwindcss,
 } from "react-icons/si";
@@ -43,11 +48,10 @@ export const NAVIGATION_LINKS = [
 ];
 
 export const HERO = {
-  name: "RAGHAV AGIWAL",
-  greet: "Hello there! 👋🏻",
-  // ✨ A gentle reminder from Raghav Keep smiling! 😊 Your smile is priceless!!✨",
+  name: "Raghav Agiwal",
+  greet: "Hello, I'm Raghav Agiwal! 👋",
   description:
-    "I am a passionate full-stack web developer with a knack for creating beautiful and functional user interfaces. I like transforming ideas into engaging web experiences for over a decade.",
+    "A Computer Science graduate from IIIT Vadodara, currently working as a Digital Specialist Engineer at Infosys. I enjoy building software solutions, solving problems, and exploring technologies, with a strong interest in Java, Spring Boot, Backend Development, and Full-Stack Engineering.",
 };
 
 export const PROJECTS = [
@@ -58,6 +62,20 @@ export const PROJECTS = [
       "A personal portfolio website built with React and Tailwind CSS to showcase my skills, projects, and contact information. Features responsive design and smooth navigation for an optimized user experience.",
     image: projectImage1,
     githubLink: "https://github.com/raghav0807/Portfolio",
+  },
+  {
+    id: 10,
+    name: "HealthAssist AI",
+    description:
+      "An AI-powered healthcare assistant built using Spring Boot and Spring AI. Implements Retrieval-Augmented Generation (RAG) to provide context-aware responses using a curated healthcare knowledge base.",
+    image: projectImage4,
+  },
+  {
+    id: 11,
+    name: "Twitter Clone - Microservices",
+    description:
+      "A microservices-based social media application built using Java and Spring Boot, featuring User and Tweet services, JWT authentication, Consul service discovery, API Gateway, and MySQL.",
+    image: projectImage2,
   },
   {
     id: 2,
@@ -128,13 +146,37 @@ export const PROJECTS = [
 ];
 
 export const BIO = [
-  "Raghav Agiwal is a passionate and driven Computer Science and Engineering student at Indian Institute of Information Technology Vadodara, with a strong focus on full-stack web development and data analytics. His expertise spans across modern web technologies such as React, Node.js, JavaScript, Tailwind CSS, MongoDB and MySQL which he uses to create full stack website with intuitive and engaging user interfaces.",
-  "In 2024,During his internship at Localitaz Geofencing Innovations, Delhi, Raghav worked on the frontend of a dynamic footwear e-commerce website. He built interactive, user-friendly interfaces using Tailwind CSS, React, and JavaScript, and supported backend integration with JWT for secure authentication.",
-  "Raghav’s diverse skill set extends beyond web development, with a solid foundation in data analysis and visualization, enabling him to extract valuable insights from large datasets. He is committed to crafting efficient, scalable, and impactful solutions in all his projects, setting him apart as a versatile and innovative developer.",
-  "Additionally, Raghav is a dedicated problem solver who has engaged with a multitude of challenges on platforms like LeetCode, honing his analytical thinking and coding skills. This consistent practice not only enhances his algorithmic proficiency but also equips him with the resilience and adaptability needed to tackle complex software development problems.",
+  "I'm Raghav Agiwal, a Computer Science graduate from IIIT Vadodara, currently working as a Digital Specialist Engineer at Infosys. I enjoy designing and developing software applications, with a strong interest in backend engineering, Java, Spring Boot, and full-stack development.",
+  "Previously, I worked as a Software Developer Intern at Odoo India, where I contributed to ERP development and customization using Python, JavaScript, Odoo ORM, XML, and PostgreSQL. I also gained frontend and full-stack development experience during my internship at Localitaz Geofencing Innovations.",
+  "I enjoy solving challenging problems, exploring new technologies, and continuously improving my engineering skills. Beyond coding, I've been involved in college leadership activities, serving as General Secretary of the Carrom Club and representing IIIT Vadodara in inter-IIIT cricket events.",
 ];
 
 export const SKILLS = [
+  {
+    icon: <FaJava className="text-4xl text-orange-600 lg:text-5xl" />,
+    name: "Java",
+    experience: "2+ years",
+  },
+  {
+    icon: <SiSpringboot className="text-4xl text-green-600 lg:text-5xl" />,
+    name: "Spring Boot",
+    experience: "Learning & Development",
+  },
+  {
+    icon: <SiAngular className="text-4xl text-red-600 lg:text-5xl" />,
+    name: "Angular",
+    experience: "Learning & Development",
+  },
+  {
+    icon: <SiPostgresql className="text-4xl text-blue-600 lg:text-5xl" />,
+    name: "PostgreSQL",
+    experience: "Hands-on",
+  },
+  {
+    icon: <SiAnsible className="text-4xl text-red-500 lg:text-5xl" />,
+    name: "Ansible",
+    experience: "Learning & Development",
+  },
   {
     icon: <RiReactjsLine className="text-4xl text-cyan-400 lg:text-5xl" />,
     name: "React",
@@ -166,11 +208,6 @@ export const SKILLS = [
     experience: "2+ year",
   },
   {
-    icon: <FaJava className="text-4xl text-orange-600 lg:text-5xl" />,
-    name: "Java",
-    experience: "2+ years",
-  },
-  {
     icon: <SiPython className="text-4xl text-blue-500 lg:text-5xl" />,
     name: "Python",
     experience: "1+ years",
@@ -179,34 +216,33 @@ export const SKILLS = [
 
 export const EXPERIENCES = [
   {
+    title: "Digital Specialist Engineer",
+    company: "Infosys",
+    duration: "December 2025 - Present",
+    description:
+      "Working as a Digital Specialist Engineer, focusing on continuous technical learning, software development, and strengthening my understanding of enterprise applications, backend technologies, and cloud fundamentals.",
+  },
+  {
     title: "Software Developer Intern",
     company: "Odoo India Private Limited",
-    duration: "February 2025 - Present",
+    duration: "February 2025 - August 2025",
     description:
-      "At Odoo India Private Limited, I am actively involved in developing and customizing business management applications using Odoo’s open-source ERP framework. Working with Python and JavaScript, I contribute to enhancing existing modules, implementing automation, and optimizing database performance. Collaborating with cross-functional teams, I ensure seamless integration of various business operations, improving efficiency and scalability for enterprise clients.",
+      "Worked on developing and customizing Odoo ERP applications using Python, JavaScript, Owl, Odoo ORM, XML, QWeb, and PostgreSQL. Contributed to POS receipt customization, multi-unit product display, salesperson selection, and custom business modules, improving usability and streamlining business workflows.",
   },
   {
     title: "Full Stack Developer Intern",
     company: "Site Guru",
     duration: "November 2024 - January 2025",
     description:
-      "As a Software Developer Intern, I contributed to various web development projects, focusing on improving site performance and user experience. Leveraging React, JavaScript, and modern frontend frameworks, I optimized UI components for better responsiveness and efficiency. I worked closely with senior developers to implement best practices, enhance SEO strategies, and refine backend integrations to streamline data flow and improve website functionality.",
+      "Worked on various web development projects, focusing on improving site performance and user experience. Used React and JavaScript to optimize responsive UI components and worked with backend integrations to improve data flow and application functionality.",
   },
   {
     title: "Software Developer Intern",
     company: "Localitaz Geofencing Innovations Private Limited",
     duration: "January 2024 - July 2024",
     description:
-      "As the Lead Frontend Developer, I spearheaded the development of the Koburg footwear e-commerce website, leveraging cutting-edge technologies like React, Tailwind CSS, and JavaScript. I worked closely with cross-functional teams, including designers and backend developers, to deliver a seamless and high-performance user experience. I created a responsive user interface that allows users to filter products by choice and category, with dynamic updates based on trends.",
+      "Worked on the Koburg footwear e-commerce website, developing responsive and interactive user interfaces using React, JavaScript, and Tailwind CSS. Collaborated on frontend development and backend integration, including JWT-based authentication.",
   },
-  {
-    title: "Project Lead",
-    company: "Hotel Management System",
-    duration: "October 2022 - March 2023",
-    description:
-      "As a Full Stack Developer, I focused on building a highly responsive and user-friendly Hotel Management System using React, Tailwind CSS and Javascript for the frontend and Node.js, MySQL and MongoDB for the backend. I implemented features such as real-time booking management, user registration, and authentication with secure JWT tokens, ensuring robust security for user logins. The system also included a complaint submission feature to enhance user interaction and support. Through a solid backend architecture with MySQL, I improved data management efficiency by 30%, resulting in a seamless experience for users.",
-  },
-
   {
     title: "Apprentice",
     company: "ChatSphere",
@@ -222,7 +258,7 @@ export const EDUCATION = [
     institution: "Indian Institute of Information Technology, Vadodara",
     duration: "December 2021 - May 2025",
     description:
-      "Currently pursuing a B.Tech with a specialization in software development and data analysis. Actively engaged in various clubs and activities, including serving as the General Secretary of the Carrom Club at college and participating in the Photography Club and Sports Club. I proudly represented my institute in cricket at the inter-IIIT sports event. Committed to enhancing my practical skills through diverse projects in web development and data visualization, I strive to bridge the gap between theoretical knowledge and real-world applications.",
+      "Graduated with a CGPA of 7.89/10. Actively participated in technical and extracurricular activities, served as General Secretary of the Carrom Club, and represented the institute in inter-IIIT cricket events.",
   },
   {
     degree: "Class 12th",
@@ -257,8 +293,8 @@ export const SOCIAL_MEDIA_LINKS = [
     icon: <FaLinkedin fontSize={25} className="hover:opacity-80" />,
   },
   {
-    href: "https://leetcode.com/raghavagiwal20", // your LeetCode link
-    icon: <FaCode fontSize={25} className="hover:opacity-80" />, // make sure you have a LeetCode icon installed
+    href: "https://leetcode.com/raghavagiwal20",
+    icon: <SiLeetcode fontSize={25} className="hover:opacity-80" />,
   },
 
   {
